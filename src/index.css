@@ -10,6 +10,23 @@
   body {
     @apply font-sans;
   }
+
+  input[type='date'] {
+    -webkit-appearance: none;
+    appearance: none;
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  input[type='date']::-webkit-date-and-time-value {
+    text-align: left;
+    margin: 0;
+  }
+
+  .dark input[type='date'] {
+    color-scheme: dark;
+  }
 }
 
 @keyframes sheetSlideUp {

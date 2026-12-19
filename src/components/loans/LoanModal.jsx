@@ -320,12 +320,14 @@ export default function LoanModal({
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
               Contract End Date (Optional)
             </label>
-            <input
-              type="date"
-              value={endDate}
-              onChange={(e) => setEndDate(e.target.value)}
-              className="w-full px-3.5 py-2.5 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"
-            />
+            <div className="flex items-center w-full h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus-within:ring-2 focus-within:ring-sky-500 overflow-hidden">
+              <input
+                type="date"
+                value={endDate}
+                onChange={(e) => setEndDate(e.target.value)}
+                className="flex-1 w-full min-w-0 h-full bg-transparent border-0 p-0 text-sm text-slate-900 dark:text-white focus:outline-none appearance-none"
+              />
+            </div>
             <p className="text-[11px] text-slate-400 mt-1">
               Target contractual date when the credit is scheduled to finish
             </p>

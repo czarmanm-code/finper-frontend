@@ -259,7 +259,7 @@ export function QuickTransactionModal({
               </Link>
             </div>
             {loadingCategories ? (
-              <div className="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-400">
+              <div className="w-full h-10 px-3 flex items-center text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-400">
                 Loading categories...
               </div>
             ) : (
@@ -267,7 +267,7 @@ export function QuickTransactionModal({
                 value={categoryId}
                 onChange={(e) => handleCategoryChange(e.target.value)}
                 required
-                className="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"
+                className="w-full h-10 px-3 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"
               >
                 {categories.map((cat) => {
                   const idVal = cat.serverId || cat.id
@@ -311,13 +311,15 @@ export function QuickTransactionModal({
             <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1">
               Date <span className="text-rose-500">*</span>
             </label>
-            <input
-              type="date"
-              required
-              value={date}
-              onChange={(e) => setDate(e.target.value)}
-              className="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-sky-500"
-            />
+            <div className="flex items-center w-full h-10 px-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus-within:ring-2 focus-within:ring-sky-500 overflow-hidden">
+              <input
+                type="date"
+                required
+                value={date}
+                onChange={(e) => setDate(e.target.value)}
+                className="flex-1 w-full min-w-0 h-full bg-transparent border-0 p-0 text-sm text-slate-900 dark:text-white focus:outline-none appearance-none"
+              />
+            </div>
           </div>
 
           {/* Description */}
@@ -330,7 +332,7 @@ export function QuickTransactionModal({
               value={description}
               onChange={(e) => setDescription(e.target.value)}
               placeholder="e.g. Groceries, Bi-weekly paycheck, Coffee"
-              className="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500"
+              className="w-full h-10 px-3 text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-500"
             />
           </div>
 

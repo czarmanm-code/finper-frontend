@@ -202,13 +202,15 @@ export default function InvestmentRecordModal({
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">
               Cutoff Date *
             </label>
-            <input
-              type="date"
-              required
-              value={date}
-              onChange={(e) => setDate(e.target.value)}
-              className="w-full px-3.5 py-2.5 text-sm rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
-            />
+            <div className="flex items-center w-full h-11 px-3.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 focus-within:ring-2 focus-within:ring-emerald-500 overflow-hidden">
+              <input
+                type="date"
+                required
+                value={date}
+                onChange={(e) => setDate(e.target.value)}
+                className="flex-1 w-full min-w-0 h-full bg-transparent border-0 p-0 text-sm text-slate-900 dark:text-white focus:outline-none appearance-none"
+              />
+            </div>
             <p className="text-[11px] text-slate-400 mt-1">
               Usually the end of the month (e.g. 30th/31st) or 1st of the following month.
             </p>
